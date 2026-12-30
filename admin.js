@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),cfg=window.SUPABASE_CONFIG||{};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
-const isLocal=location.hostname==="localhost"||location.hostname==="127.0.0.1";
+const isLocal=location.protocol==="file:"||location.hostname==="localhost"||["127.0.0.1","[::1]","[::]"].includes(location.hostname);
 const isDemoMode=(!cfg.url||cfg.url.includes("YOUR-PROJECT"))&&isLocal;
 const sb=cfg.url&&!cfg.url.includes("YOUR-PROJECT")?window.supabase.createClient(cfg.url,cfg.anonKey):null;
 
@@ -57,3 +57,10 @@ $("#logout").onclick=async()=>{if(sb)await sb.auth.signOut();location.reload()};
 sb?.auth.getSession().then(r=>r.data.session&&enter());
 async function toStorage(d){const p=Date.now()+".jpg",r=await sb.storage.from("media").upload(p,await(await fetch(d)).blob());if(r.error){$("#err").textContent=r.error.message;return null}return sb.storage.from("media").getPublicUrl(p).data.publicUrl}
 if(isDemoMode)$("#demoBadge").style.display="";
+if(!sb){
+ $("#email").type="text";$("#email").parentNode.firstChild.textContent="Username";
+ $("#loginView h2").nextElementSibling.textContent=isDemoMode?"Demo mode: username admin, password admin123":"Demo login works only on http://localhost:8000/admin.html";
+ $("#password").onkeydown=e=>{if(e.key==="Enter")$("#login").click()};
+}
+if(isDemoMode){$("#email").type="text";$("#email").parentElement.firstChild.textContent="Username";$("#loginView p:not(.eyebrow)").textContent="Demo login: admin / admin123. Changes stay in this browser only."}
+["#email","#password"].forEach(s=>$(s).onkeydown=e=>{if(e.key==="Enter")$("#login").click()});

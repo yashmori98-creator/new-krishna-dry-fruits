@@ -428,3 +428,15 @@ figcaption{
 .category-rail{display:flex!important;overflow-x:auto;scroll-snap-type:none;scroll-behavior:auto}.category-rail>*{flex:0 0 130px}
 .group{grid-column:1/-1;font-family:var(--serif);font-size:24px;margin:18px 0 0}
 .testimonial-grid{display:grid!important}
+.enquire{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:30px;background:var(--brown);color:#fff}
+.product-bottom{flex-wrap:wrap;gap:10px}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 32px)}
+ .category-rail-wrap .rail-arrow{display:none}
+ .category-rail>*{flex:0 0 96px!important}.category-rail .category-image{width:96px;height:96px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .product-info{padding:10px}.product-info p{display:none}.product-bottom{flex-direction:column;align-items:stretch}
+ #galleryGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .section{padding-top:48px;padding-bottom:48px}
+}
+.hero-trust b,.hero-trust small{display:block}.special-copy h2{margin-bottom:20px}

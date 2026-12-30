@@ -62,3 +62,4 @@ const logo=new Image();logo.onload=()=>$$(".brand-symbol").forEach(e=>e.innerHTM
 $("#showBest").onclick=()=>{pick=null;products()};
 addEventListener("storage",load);
 load();
+addEventListener("scroll",()=>$("#progress").style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight||1)})`,{passive:true});
