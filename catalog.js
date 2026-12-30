@@ -16,8 +16,6 @@ const PRICES={
 const CATALOG={
  "Nuts": [
   "Almonds",
-  "California Almonds",
-  "Mamra Almonds",
   "Cashews",
   "W240 Cashews",
   "W320 Cashews",

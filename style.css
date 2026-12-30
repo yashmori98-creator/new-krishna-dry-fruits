@@ -423,3 +423,8 @@ figcaption{
   .hero-main-img{animation:none}
   .hero-spark{animation:none}
 }
+
+[hidden]{display:none!important}
+.category-rail{display:flex!important;overflow-x:auto;scroll-snap-type:none;scroll-behavior:auto}.category-rail>*{flex:0 0 130px}
+.group{grid-column:1/-1;font-family:var(--serif);font-size:24px;margin:18px 0 0}
+.testimonial-grid{display:grid!important}
