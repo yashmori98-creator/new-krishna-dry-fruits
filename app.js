@@ -50,10 +50,18 @@ function products(){
  $("#showBest").hidden=pick===null;
 }
 
+function catMarkup(c,i,clone){
+ return `<button class="category pop${pick===c.id?" active":""}" style="--i:${i%10}" data-category="${esc(c.id)}"${clone?' aria-hidden="true" tabindex="-1"':""}><span class="category-image">${img(c.image_url,c.name,"assets/"+slug(c.name))}</span><b>${esc(c.name)}</b></button>`;
+}
+
 function renderCategories(){
- catGrid.innerHTML=cats.map((c,i)=>`<button class="category pop${pick===c.id?" active":""}" style="--i:${i%10}" data-category="${esc(c.id)}"><span class="category-image">${img(c.image_url,c.name,"assets/"+slug(c.name))}</span><b>${esc(c.name)}</b></button>`).join("");
- $$(".category").forEach((b,i)=>b.onclick=()=>{
-  pick=cats[i].id;
+ // Duplicate items when there are enough categories for a seamless endless slideshow
+ const loop=cats.length>=4;
+ catGrid.innerHTML=cats.map((c,i)=>catMarkup(c,i,false)).join("")+(loop?cats.map((c,i)=>catMarkup(c,i,true)).join(""):"");
+ catGrid.dataset.loop=loop?"1":"0";
+ $$(".category").forEach(b=>b.onclick=()=>{
+  const id=b.dataset.category;
+  pick=cats.find(c=>String(c.id)===id)?.id??id;
   viewChange(products);
   $("#products").scrollIntoView({behavior:window.animOn?.()?"smooth":"auto"});
  });
@@ -89,13 +97,28 @@ function renderCategories(){
  window.NKMotion?.refresh();
 }
 
-let hold=false,pos=0,dir=1;
+let hold=false,pos=0,lastTs=0;
 ["pointerenter","touchstart","focusin"].forEach(t=>catGrid.addEventListener(t,()=>hold=true,{passive:true}));
-["pointerleave","touchend","focusout"].forEach(t=>catGrid.addEventListener(t,()=>hold=false,{passive:true}));
-(function auto(){requestAnimationFrame(auto);
- if(hold||!window.animOn?.()||document.documentElement.classList.contains("no-float")){pos=catGrid.scrollLeft;return}
- const max=catGrid.scrollWidth-catGrid.clientWidth;if(max<=0)return;
- pos+=.45*dir;if(pos>=max)dir=-1;if(pos<=0)dir=1;catGrid.scrollLeft=pos})();
+["pointerleave","touchend","focusout"].forEach(t=>catGrid.addEventListener(t,()=>{hold=false;pos=catGrid.scrollLeft},{passive:true}));
+(function auto(ts){
+ requestAnimationFrame(auto);
+ const dt=lastTs?Math.min(50,ts-lastTs):16;
+ lastTs=ts;
+ const disabled=document.documentElement.classList.contains("no-animations")||document.documentElement.classList.contains("no-float");
+ if(hold||disabled||cats.length<2){pos=catGrid.scrollLeft;return}
+ const max=catGrid.scrollWidth-catGrid.clientWidth;
+ if(max<=0)return;
+ const speedMul=set.anim_speed==="slow"?0.6:set.anim_speed==="fast"?1.55:1;
+ const pxPerSec=42*speedMul;
+ pos+=pxPerSec*(dt/1000);
+ if(catGrid.dataset.loop==="1"){
+  const half=catGrid.scrollWidth/2;
+  if(half>0&&pos>=half)pos-=half;
+ }else if(pos>=max){
+  pos=0;
+ }
+ catGrid.scrollLeft=pos;
+})();
 
 async function load(){
  if(sb){
@@ -118,8 +141,15 @@ async function load(){
  renderCategories();
 }
 
-$(".rail-prev").onclick=()=>catGrid.scrollBy({left:-360,behavior:window.animOn?.()?"smooth":"instant"});
-$(".rail-next").onclick=()=>catGrid.scrollBy({left:360,behavior:window.animOn?.()?"smooth":"instant"});
+let arrowPause=null;
+const nudgeRail=delta=>{
+ hold=true;
+ clearTimeout(arrowPause);
+ catGrid.scrollBy({left:delta,behavior:window.animOn?.()?"smooth":"instant"});
+ arrowPause=setTimeout(()=>{pos=catGrid.scrollLeft;hold=false},650);
+};
+$(".rail-prev").onclick=()=>nudgeRail(-320);
+$(".rail-next").onclick=()=>nudgeRail(320);
 $("#menuToggle").onclick=()=>{
  const open=$("#navLinks").classList.toggle("open");
  $("#menuToggle").setAttribute("aria-expanded",open);

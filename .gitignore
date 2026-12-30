@@ -1,0 +1,167 @@
+Saari **118 unique images** seedhe **`assets/`** folder ke andar save karni hain (**koi subfolder nahi**).
+
+### Summary Count
+| Type | Total Images |
+| --- | ---: |
+| Website Images | **10** |
+| Category Images | **12** |
+| Product Images (unique) | **96** |
+| **GRAND TOTAL** | **118** |
+
+> Note: `roasted-pistachios.webp`, `roasted-peanuts.webp`, aur `dry-coconut-powder.webp` 2 categories mein common hain — flat `assets/` folder hone ki wajah se unhe sirf **1 baar** save karna hai.
+
+---
+
+### 1. Website Images (10)
+- `logo.png`
+- `hero.jpg`
+- `special.jpg`
+- `about.jpg`
+- `gallery-1.jpg`
+- `gallery-2.jpg`
+- `gallery-3.jpg`
+- `gallery-4.jpg`
+- `gallery-5.jpg`
+- `gallery-6.jpg`
+
+---
+
+### 2. Category Images (12)
+- `nuts.webp` — Nuts
+- `seeds.webp` — Seeds
+- `dried-fruits.webp` — Dried Fruits
+- `raisins-kishmish.webp` — Raisins & Kishmish
+- `dates-khajoor.webp` — Dates & Khajoor
+- `roasted-salted.webp` — Roasted & Salted
+- `makhana.webp` — Makhana
+- `dry-fruit-mixes.webp` — Dry Fruit Mixes
+- `peanuts-legumes.webp` — Peanuts & Legumes
+- `coconut-products.webp` — Coconut Products
+- `dry-fruit-sweets.webp` — Dry Fruit Sweets
+- `powders-flakes.webp` — Powders & Flakes
+
+---
+
+### 3. Product Images (96)
+
+**Nuts (12)**
+- `almonds.webp`
+- `cashews.webp`
+- `w240-cashews.webp`
+- `w320-cashews.webp`
+- `walnuts.webp`
+- `walnut-kernels.webp`
+- `pistachios.webp`
+- `roasted-pistachios.webp`
+- `hazelnuts.webp`
+- `macadamia-nuts.webp`
+- `brazil-nuts.webp`
+- `pecans.webp`
+
+**Seeds (10)**
+- `pumpkin-seeds.webp`
+- `sunflower-seeds.webp`
+- `chia-seeds.webp`
+- `flax-seeds.webp`
+- `watermelon-seeds.webp`
+- `muskmelon-seeds.webp`
+- `sesame-seeds.webp`
+- `black-sesame-seeds.webp`
+- `basil-seeds-sabja.webp`
+- `hemp-seeds.webp`
+
+**Dried Fruits (10)**
+- `anjeer.webp`
+- `dried-apricots.webp`
+- `dried-cranberries.webp`
+- `dried-blueberries.webp`
+- `dried-mango.webp`
+- `dried-kiwi.webp`
+- `dried-pineapple.webp`
+- `dried-papaya.webp`
+- `prunes.webp`
+- `dry-dates.webp`
+
+**Raisins & Kishmish (7)**
+- `green-raisins.webp`
+- `golden-raisins.webp`
+- `black-raisins.webp`
+- `brown-raisins.webp`
+- `long-raisins.webp`
+- `seedless-raisins.webp`
+- `munakka.webp`
+
+**Dates & Khajoor (8)**
+- `medjool-dates.webp`
+- `ajwa-dates.webp`
+- `kimia-dates.webp`
+- `safawi-dates.webp`
+- `mabroom-dates.webp`
+- `sukkari-dates.webp`
+- `kalmi-dates.webp`
+- `zahidi-dates.webp`
+
+**Roasted & Salted (9)**
+- `roasted-almonds.webp`
+- `salted-almonds.webp`
+- `roasted-cashews.webp`
+- `masala-cashews.webp`
+- `salted-pistachios.webp`
+- `roasted-peanuts.webp`
+- `peri-peri-nuts.webp`
+- `honey-roasted-nuts.webp`
+- `mixed-roasted-nuts.webp`
+
+**Makhana (7)**
+- `plain-makhana.webp`
+- `roasted-makhana.webp`
+- `salted-makhana.webp`
+- `peri-peri-makhana.webp`
+- `cheese-makhana.webp`
+- `pudina-makhana.webp`
+- `caramel-makhana.webp`
+
+**Dry Fruit Mixes (8)**
+- `premium-dry-fruit-mix.webp`
+- `daily-healthy-mix.webp`
+- `trail-mix.webp`
+- `nuts-seeds-mix.webp`
+- `royal-dry-fruit-mix.webp`
+- `student-energy-mix.webp`
+- `office-snack-mix.webp`
+- `family-pack-mix.webp`
+
+**Peanuts & Legumes (6)**
+- `raw-peanuts.webp`
+- `salted-peanuts.webp`
+- `masala-peanuts.webp`
+- `peanut-kernels.webp`
+- `roasted-chana.webp`
+- `chana-dal.webp`
+
+**Coconut Products (5)**
+- `dry-coconut.webp`
+- `coconut-slices.webp`
+- `desiccated-coconut.webp`
+- `coconut-chips.webp`
+- `dry-coconut-powder.webp`
+
+**Dry Fruit Sweets (7)**
+- `anjeer-roll.webp`
+- `khajoor-roll.webp`
+- `dry-fruit-laddu.webp`
+- `dry-fruit-chikki.webp`
+- `kaju-katli.webp`
+- `dry-fruit-barfi.webp`
+- `dry-fruit-bites.webp`
+
+**Powders & Flakes (7)**
+- `almond-powder.webp`
+- `cashew-powder.webp`
+- `pistachio-powder.webp`
+- `walnut-powder.webp`
+- `almond-flakes.webp`
+- `pistachio-flakes.webp`
+- `mixed-dry-fruit-powder.webp`
+
+*(Yahi poori list [IMAGE-NAMES.txt](file:///f:/projects/new-krishna-dry-fruits/assets/IMAGE-NAMES.txt) mein bhi saved hai.)*
