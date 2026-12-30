@@ -34,3 +34,10 @@ insert into products(name,category_id) select x,c.id from d join c on c.name=d.c
 -- After creating your user in Authentication:
 -- insert into admins select id from auth.users where email='you@example.com';
 alter table categories add column if not exists starting_price numeric check(starting_price>=0);
+-- Granular Website Animation Settings (safe additive migrations)
+alter table site_settings add column if not exists anim_scroll boolean default true;
+alter table site_settings add column if not exists anim_parallax boolean default true;
+alter table site_settings add column if not exists anim_hover boolean default true;
+alter table site_settings add column if not exists anim_float boolean default true;
+alter table site_settings add column if not exists anim_transitions boolean default true;
+alter table site_settings add column if not exists anim_speed text default 'normal' check(anim_speed in ('slow','normal','fast'));

@@ -1,6 +1,6 @@
-Save every image directly in this assets folder with exactly these names.
+Save EVERY image directly inside this assets/ folder (NO subfolders).
 
-WEBSITE
+WEBSITE IMAGES (assets/)
 logo.png
 hero.jpg
 special.jpg
@@ -12,139 +12,138 @@ gallery-4.jpg
 gallery-5.jpg
 gallery-6.jpg
 
-NUTS
-cat-nuts.jpg  (category circle)
-almonds.jpg  = Almonds
-california-almonds.jpg  = California Almonds
-mamra-almonds.jpg  = Mamra Almonds
-cashews.jpg  = Cashews
-w240-cashews.jpg  = W240 Cashews
-w320-cashews.jpg  = W320 Cashews
-walnuts.jpg  = Walnuts
-walnut-kernels.jpg  = Walnut Kernels
-pistachios.jpg  = Pistachios
-roasted-pistachios.jpg  = Roasted Pistachios
-hazelnuts.jpg  = Hazelnuts
-macadamia-nuts.jpg  = Macadamia Nuts
-brazil-nuts.jpg  = Brazil Nuts
-pecans.jpg  = Pecans
+CATEGORY IMAGES (assets/)
+nuts.webp = Nuts
+seeds.webp = Seeds
+dried-fruits.webp = Dried Fruits
+raisins-kishmish.webp = Raisins & Kishmish
+dates-khajoor.webp = Dates & Khajoor
+roasted-salted.webp = Roasted & Salted
+makhana.webp = Makhana
+dry-fruit-mixes.webp = Dry Fruit Mixes
+peanuts-legumes.webp = Peanuts & Legumes
+coconut-products.webp = Coconut Products
+dry-fruit-sweets.webp = Dry Fruit Sweets
+powders-flakes.webp = Powders & Flakes
 
-SEEDS
-cat-seeds.jpg  (category circle)
-pumpkin-seeds.jpg  = Pumpkin Seeds
-sunflower-seeds.jpg  = Sunflower Seeds
-chia-seeds.jpg  = Chia Seeds
-flax-seeds.jpg  = Flax Seeds
-watermelon-seeds.jpg  = Watermelon Seeds
-muskmelon-seeds.jpg  = Muskmelon Seeds
-sesame-seeds.jpg  = Sesame Seeds
-black-sesame-seeds.jpg  = Black Sesame Seeds
-basil-seeds-sabja.jpg  = Basil Seeds (Sabja)
-hemp-seeds.jpg  = Hemp Seeds
+PRODUCT IMAGES (assets/)
 
-DRIED FRUITS
-cat-dried-fruits.jpg  (category circle)
-anjeer.jpg  = Anjeer
-dried-apricots.jpg  = Dried Apricots
-dried-cranberries.jpg  = Dried Cranberries
-dried-blueberries.jpg  = Dried Blueberries
-dried-mango.jpg  = Dried Mango
-dried-kiwi.jpg  = Dried Kiwi
-dried-pineapple.jpg  = Dried Pineapple
-dried-papaya.jpg  = Dried Papaya
-prunes.jpg  = Prunes
-dry-dates.jpg  = Dry Dates
+Nuts (12)
+almonds.webp = Almonds
+cashews.webp = Cashews
+w240-cashews.webp = W240 Cashews
+w320-cashews.webp = W320 Cashews
+walnuts.webp = Walnuts
+walnut-kernels.webp = Walnut Kernels
+pistachios.webp = Pistachios
+roasted-pistachios.webp = Roasted Pistachios
+hazelnuts.webp = Hazelnuts
+macadamia-nuts.webp = Macadamia Nuts
+brazil-nuts.webp = Brazil Nuts
+pecans.webp = Pecans
 
-RAISINS & KISHMISH
-cat-raisins-kishmish.jpg  (category circle)
-green-raisins.jpg  = Green Raisins
-golden-raisins.jpg  = Golden Raisins
-black-raisins.jpg  = Black Raisins
-brown-raisins.jpg  = Brown Raisins
-long-raisins.jpg  = Long Raisins
-seedless-raisins.jpg  = Seedless Raisins
-munakka.jpg  = Munakka
+Seeds (10)
+pumpkin-seeds.webp = Pumpkin Seeds
+sunflower-seeds.webp = Sunflower Seeds
+chia-seeds.webp = Chia Seeds
+flax-seeds.webp = Flax Seeds
+watermelon-seeds.webp = Watermelon Seeds
+muskmelon-seeds.webp = Muskmelon Seeds
+sesame-seeds.webp = Sesame Seeds
+black-sesame-seeds.webp = Black Sesame Seeds
+basil-seeds-sabja.webp = Basil Seeds (Sabja)
+hemp-seeds.webp = Hemp Seeds
 
-DATES & KHAJOOR
-cat-dates-khajoor.jpg  (category circle)
-medjool-dates.jpg  = Medjool Dates
-ajwa-dates.jpg  = Ajwa Dates
-kimia-dates.jpg  = Kimia Dates
-safawi-dates.jpg  = Safawi Dates
-mabroom-dates.jpg  = Mabroom Dates
-sukkari-dates.jpg  = Sukkari Dates
-kalmi-dates.jpg  = Kalmi Dates
-zahidi-dates.jpg  = Zahidi Dates
+Dried Fruits (10)
+anjeer.webp = Anjeer
+dried-apricots.webp = Dried Apricots
+dried-cranberries.webp = Dried Cranberries
+dried-blueberries.webp = Dried Blueberries
+dried-mango.webp = Dried Mango
+dried-kiwi.webp = Dried Kiwi
+dried-pineapple.webp = Dried Pineapple
+dried-papaya.webp = Dried Papaya
+prunes.webp = Prunes
+dry-dates.webp = Dry Dates
 
-ROASTED & SALTED
-cat-roasted-salted.jpg  (category circle)
-roasted-almonds.jpg  = Roasted Almonds
-salted-almonds.jpg  = Salted Almonds
-roasted-cashews.jpg  = Roasted Cashews
-masala-cashews.jpg  = Masala Cashews
-salted-pistachios.jpg  = Salted Pistachios
-roasted-pistachios.jpg  = Roasted Pistachios
-roasted-peanuts.jpg  = Roasted Peanuts
-peri-peri-nuts.jpg  = Peri Peri Nuts
-honey-roasted-nuts.jpg  = Honey Roasted Nuts
-mixed-roasted-nuts.jpg  = Mixed Roasted Nuts
+Raisins & Kishmish (7)
+green-raisins.webp = Green Raisins
+golden-raisins.webp = Golden Raisins
+black-raisins.webp = Black Raisins
+brown-raisins.webp = Brown Raisins
+long-raisins.webp = Long Raisins
+seedless-raisins.webp = Seedless Raisins
+munakka.webp = Munakka
 
-MAKHANA
-cat-makhana.jpg  (category circle)
-plain-makhana.jpg  = Plain Makhana
-roasted-makhana.jpg  = Roasted Makhana
-salted-makhana.jpg  = Salted Makhana
-peri-peri-makhana.jpg  = Peri Peri Makhana
-cheese-makhana.jpg  = Cheese Makhana
-pudina-makhana.jpg  = Pudina Makhana
-caramel-makhana.jpg  = Caramel Makhana
+Dates & Khajoor (8)
+medjool-dates.webp = Medjool Dates
+ajwa-dates.webp = Ajwa Dates
+kimia-dates.webp = Kimia Dates
+safawi-dates.webp = Safawi Dates
+mabroom-dates.webp = Mabroom Dates
+sukkari-dates.webp = Sukkari Dates
+kalmi-dates.webp = Kalmi Dates
+zahidi-dates.webp = Zahidi Dates
 
-DRY FRUIT MIXES
-cat-dry-fruit-mixes.jpg  (category circle)
-premium-dry-fruit-mix.jpg  = Premium Dry Fruit Mix
-daily-healthy-mix.jpg  = Daily Healthy Mix
-trail-mix.jpg  = Trail Mix
-nuts-seeds-mix.jpg  = Nuts & Seeds Mix
-royal-dry-fruit-mix.jpg  = Royal Dry Fruit Mix
-student-energy-mix.jpg  = Student Energy Mix
-office-snack-mix.jpg  = Office Snack Mix
-family-pack-mix.jpg  = Family Pack Mix
+Roasted & Salted (9)
+roasted-almonds.webp = Roasted Almonds
+salted-almonds.webp = Salted Almonds
+roasted-cashews.webp = Roasted Cashews
+masala-cashews.webp = Masala Cashews
+salted-pistachios.webp = Salted Pistachios
+roasted-peanuts.webp = Roasted Peanuts
+peri-peri-nuts.webp = Peri Peri Nuts
+honey-roasted-nuts.webp = Honey Roasted Nuts
+mixed-roasted-nuts.webp = Mixed Roasted Nuts
 
-PEANUTS & LEGUMES
-cat-peanuts-legumes.jpg  (category circle)
-raw-peanuts.jpg  = Raw Peanuts
-roasted-peanuts.jpg  = Roasted Peanuts
-salted-peanuts.jpg  = Salted Peanuts
-masala-peanuts.jpg  = Masala Peanuts
-peanut-kernels.jpg  = Peanut Kernels
-roasted-chana.jpg  = Roasted Chana
-chana-dal.jpg  = Chana Dal
+Makhana (7)
+plain-makhana.webp = Plain Makhana
+roasted-makhana.webp = Roasted Makhana
+salted-makhana.webp = Salted Makhana
+peri-peri-makhana.webp = Peri Peri Makhana
+cheese-makhana.webp = Cheese Makhana
+pudina-makhana.webp = Pudina Makhana
+caramel-makhana.webp = Caramel Makhana
 
-COCONUT PRODUCTS
-cat-coconut-products.jpg  (category circle)
-dry-coconut.jpg  = Dry Coconut
-coconut-slices.jpg  = Coconut Slices
-desiccated-coconut.jpg  = Desiccated Coconut
-coconut-chips.jpg  = Coconut Chips
-dry-coconut-powder.jpg  = Dry Coconut Powder
+Dry Fruit Mixes (8)
+premium-dry-fruit-mix.webp = Premium Dry Fruit Mix
+daily-healthy-mix.webp = Daily Healthy Mix
+trail-mix.webp = Trail Mix
+nuts-seeds-mix.webp = Nuts & Seeds Mix
+royal-dry-fruit-mix.webp = Royal Dry Fruit Mix
+student-energy-mix.webp = Student Energy Mix
+office-snack-mix.webp = Office Snack Mix
+family-pack-mix.webp = Family Pack Mix
 
-DRY FRUIT SWEETS
-cat-dry-fruit-sweets.jpg  (category circle)
-anjeer-roll.jpg  = Anjeer Roll
-khajoor-roll.jpg  = Khajoor Roll
-dry-fruit-laddu.jpg  = Dry Fruit Laddu
-dry-fruit-chikki.jpg  = Dry Fruit Chikki
-kaju-katli.jpg  = Kaju Katli
-dry-fruit-barfi.jpg  = Dry Fruit Barfi
-dry-fruit-bites.jpg  = Dry Fruit Bites
+Peanuts & Legumes (6)
+raw-peanuts.webp = Raw Peanuts
+salted-peanuts.webp = Salted Peanuts
+masala-peanuts.webp = Masala Peanuts
+peanut-kernels.webp = Peanut Kernels
+roasted-chana.webp = Roasted Chana
+chana-dal.webp = Chana Dal
 
-POWDERS & FLAKES
-cat-powders-flakes.jpg  (category circle)
-almond-powder.jpg  = Almond Powder
-cashew-powder.jpg  = Cashew Powder
-pistachio-powder.jpg  = Pistachio Powder
-walnut-powder.jpg  = Walnut Powder
-dry-coconut-powder.jpg  = Dry Coconut Powder
-almond-flakes.jpg  = Almond Flakes
-pistachio-flakes.jpg  = Pistachio Flakes
-mixed-dry-fruit-powder.jpg  = Mixed Dry Fruit Powder
+Coconut Products (5)
+dry-coconut.webp = Dry Coconut
+coconut-slices.webp = Coconut Slices
+desiccated-coconut.webp = Desiccated Coconut
+coconut-chips.webp = Coconut Chips
+dry-coconut-powder.webp = Dry Coconut Powder
+
+Dry Fruit Sweets (7)
+anjeer-roll.webp = Anjeer Roll
+khajoor-roll.webp = Khajoor Roll
+dry-fruit-laddu.webp = Dry Fruit Laddu
+dry-fruit-chikki.webp = Dry Fruit Chikki
+kaju-katli.webp = Kaju Katli
+dry-fruit-barfi.webp = Dry Fruit Barfi
+dry-fruit-bites.webp = Dry Fruit Bites
+
+Powders & Flakes (7)
+almond-powder.webp = Almond Powder
+cashew-powder.webp = Cashew Powder
+pistachio-powder.webp = Pistachio Powder
+walnut-powder.webp = Walnut Powder
+almond-flakes.webp = Almond Flakes
+pistachio-flakes.webp = Pistachio Flakes
+mixed-dry-fruit-powder.webp = Mixed Dry Fruit Powder
