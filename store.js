@@ -12,3 +12,5 @@ window.demoSeed=()=>{
  site_settings:[{id:1,phone:"+917698667669",whatsapp:"917698667669",address:"",opening_hours:"",email:"",instagram:"",facebook:"",logo_url:"",animations:true}]};
 };
 window.demoGet=t=>{try{const v=localStorage.getItem("nk2_"+t);if(v)return JSON.parse(v)}catch(e){}return demoSeed()[t]};
+// Apply the saved animation switch before the page paints
+try{const k=localStorage.getItem("nk_anim");const on=k!==null&&!window.SUPABASE_CONFIG?.url?.includes("YOUR-PROJECT")?k==="1":demoGet("site_settings")[0].animations;if(!on)document.documentElement.classList.add("no-animations")}catch(e){}

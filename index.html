@@ -18,6 +18,7 @@
 <script src="catalog.js"></script><script src="store.js"></script></head>
 
 <body>
+<div id="loader"><span>NK</span></div>
     <div class="scroll-progress" id="progress"></div>
 
     <header class="site-header">
@@ -62,7 +63,7 @@
                 </div>
                 <div class="category-rail-wrap"><button class="rail-arrow rail-prev"
                         aria-label="Scroll categories left">‹</button>
-                    <div class="category-rail" id="categoryGrid"></div><button class="rail-arrow rail-next"
+                    <div class="category-rail" id="categoryGrid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div><button class="rail-arrow rail-next"
                         aria-label="Scroll categories right">›</button>
                 </div>
             </div>
@@ -112,7 +113,7 @@
                     <h2>Our <em>Bestsellers</em></h2>
                     <p>Explore popular picks from our collection. Contact us for current prices and availability.</p>
                 </div>
-                <button class="button outline" id="showBest" hidden>Show bestsellers</button><div class="product-grid" id="productGrid"></div>
+                <button class="button outline" id="showBest" hidden>Show bestsellers</button><div class="product-grid" id="productGrid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
                 <div class="catalogue-foot"><span>Want something specific?</span><a href="#contact">Ask us about our
                         full range ↗</a></div>
             </div>
@@ -186,7 +187,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-config.js"></script>
     
-    <script src="app.js"></script>
+    <script src="fx.js"></script><script src="app.js"></script>
 </body>
 
 </html>

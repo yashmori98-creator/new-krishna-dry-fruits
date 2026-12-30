@@ -64,3 +64,12 @@ if(!sb){
 }
 if(isDemoMode){$("#email").type="text";$("#email").parentElement.firstChild.textContent="Username";$("#loginView p:not(.eyebrow)").textContent="Demo login: admin / admin123. Changes stay in this browser only."}
 ["#email","#password"].forEach(s=>$(s).onkeydown=e=>{if(e.key==="Enter")$("#login").click()});
+// Dashboard animation switch
+const baseShow=show;
+show=t=>{baseShow(t);if(t!=="overview")return;
+ const s=data.site_settings[0]||{id:1,animations:true};
+ $("#content").insertAdjacentHTML("beforeend",`<label class="panel" style="display:flex;gap:12px;align-items:center"><input type="checkbox" id="anim" class="switch" role="switch" ${s.animations?"checked":""}> Website animations: <b>${s.animations?"ON":"OFF"}</b>${matchMedia("(prefers-reduced-motion: reduce)").matches?"<small>This device has reduce motion on, so animations stay off here.</small>":""}</label>`);
+ $("#anim").onchange=async e=>{const o={...s,id:1,animations:e.target.checked};
+  if(sb){const r=await sb.from("site_settings").upsert(o);if(r.error)return alert(r.error.message)}else if(!demoSet("site_settings",[o]))return;
+  load()};
+};

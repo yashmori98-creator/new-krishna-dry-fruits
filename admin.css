@@ -9,3 +9,6 @@
  .main{margin:0!important;width:100%!important;padding:16px!important}
 }
 @media(max-width:800px){.sidebar{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px}#tabs{width:100%;flex:none}}
+input.switch{appearance:none;width:52px!important;height:30px!important;border-radius:30px;background:#c9bfae;position:relative;cursor:pointer;flex:none}
+input.switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
+input.switch:checked{background:#2f8f4e}input.switch:checked::after{left:25px}

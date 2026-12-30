@@ -440,3 +440,22 @@ figcaption{
  .section{padding-top:48px;padding-bottom:48px}
 }
 .hero-trust b,.hero-trust small{display:block}.special-copy h2{margin-bottom:20px}
+html.no-animations{scroll-behavior:auto}
+.no-animations *,.no-animations *::before,.no-animations *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.no-animations .scroll-progress{display:none}
+#loader{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--cream);animation:bye .4s .9s forwards}
+#loader span{font:600 30px var(--serif);color:var(--gold);border:2px solid var(--gold);border-radius:50%;width:84px;height:84px;display:grid;place-items:center;animation:pulse .9s ease-in-out}
+@keyframes bye{to{opacity:0;visibility:hidden}}@keyframes pulse{50%{scale:1.12}}
+.no-animations #loader{display:none}
+.skeleton{min-height:110px;min-width:110px;border-radius:18px;background:linear-gradient(100deg,#eadfca 30%,#f7f0e2 50%,#eadfca 70%) 0 0/200% 100%;animation:shine 1.2s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+.site-header,.nav .brand-symbol{transition:height .3s,width .3s,box-shadow .3s}
+.site-header.shrink{height:58px;box-shadow:0 8px 24px #39261914}.shrink .brand-symbol{width:28px;height:28px}
+#galleryGrid figure{cursor:zoom-in}
+.lightbox{border:0;padding:0;background:none;cursor:zoom-out}.lightbox img{max-width:92vw;max-height:88vh;border-radius:12px}
+.lightbox::backdrop{background:#1f120ddd}.lightbox[open] img{animation:zoom .3s}@keyframes zoom{from{scale:.85;opacity:0}}
+@media(max-width:640px){
+ .nav-links{display:flex!important;position:fixed!important;top:100%!important;right:0!important;left:auto!important;width:min(280px,82vw)!important;height:calc(100dvh - 100%);overflow:auto;flex-direction:column;align-items:stretch;background:var(--paper);padding:20px!important;translate:100% 0;visibility:hidden;transition:translate .35s,visibility .35s}
+ .nav-links.open{translate:0 0;visibility:visible}
+}
+@media(prefers-reduced-motion:reduce){#loader{display:none}.skeleton{animation:none}}
