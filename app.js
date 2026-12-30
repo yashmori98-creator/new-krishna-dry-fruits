@@ -9,9 +9,9 @@ const catGrid=$("#categoryGrid"),grid=$("#productGrid");
 function products(){
  const list=prods.filter(p=>pick===null?p.bestseller:p.category_id===pick),cat=cats.find(c=>c.id===pick);
  $("#products h2").textContent=cat?cat.name:"Our Bestsellers";
- const card=(p,i)=>{const price=p.starting_price||cats.find(c=>c.id===p.category_id)?.starting_price;return `<article class="product-card pop" style="--i:${i%8}"><div class="product-photo">${img(p.image_url,p.name,"assets/products/"+slug(p.name))}${p.bestseller?'<span class="badge">Best Seller</span>':''}</div><div class="product-info"><small>${esc(p.subcategory||"")}</small><h3>${esc(p.name)}</h3><p>${esc(p.description||"A wholesome favourite from our collection.")}</p><div class="product-bottom"><span class="price">${price?"Starting at ₹"+Number(price).toLocaleString("en-IN"):"Price on request"}</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${esc(set.whatsapp)}?text=${encodeURIComponent(`Hello New Krishna Dry Fruits and More, I would like to enquire about ${p.name}. Please share the details.`)}">Enquire</a></div></div></article>`};
+ const card=(p,i)=>{const price=p.starting_price||cats.find(c=>c.id===p.category_id)?.starting_price;return `<article class="product-card pop" style="--i:${i%8}"><div class="product-photo">${img(p.image_url,p.name,"assets/products/"+slug(p.name))}${p.bestseller?'<span class="badge">Best Seller</span>':''}</div><div class="product-info"><small>${esc(p.subcategory||group(p))}</small><h3>${esc(p.name)}</h3><p>${esc(p.description||"A wholesome favourite from our collection.")}</p><div class="product-bottom"><span class="price">${price?"Starting at ₹"+Number(price).toLocaleString("en-IN"):"Price on request"}</span><a class="enquire" target="_blank" rel="noopener" href="https://wa.me/${esc(set.whatsapp)}?text=${encodeURIComponent(`Hello New Krishna Dry Fruits and More, I would like to enquire about ${p.name}. Please share the details.`)}">Enquire</a></div></div></article>`};
  const group=p=>{const n=cats.find(c=>c.id===p.category_id)?.name;return n==="Nuts"||n==="Seeds"?n:/Mixes|Sweets/.test(n)?"Gifts":"Dry Fruits"};
- grid.innerHTML=(pick===null?["Nuts","Seeds","Dry Fruits","Gifts"].map(g=>{const l=list.filter(p=>group(p)===g);return l.length?`<h3 class="group">${g}</h3>`+l.map(card).join(""):""}).join(""):list.map(card).join(""))||"<p>No products here yet.</p>";
+ grid.innerHTML=(pick===null?["Nuts","Seeds","Dry Fruits","Gifts"].map(g=>{const l=list.filter(p=>group(p)===g);return l.length?l.map(card).join(""):""}).join(""):list.map(card).join(""))||"<p>No products here yet.</p>";
  $("#showBest").hidden=pick===null;
 }
 
@@ -56,8 +56,9 @@ $(".rail-prev").onclick=()=>catGrid.scrollBy({left:-360,behavior:set.animations?
 $(".rail-next").onclick=()=>catGrid.scrollBy({left:360,behavior:set.animations?"smooth":"instant"});
 $("#menuToggle").onclick=()=>$("#menuToggle").setAttribute("aria-expanded",$("#navLinks").classList.toggle("open"));
 $$("#navLinks a").forEach(a=>a.onclick=()=>$("#navLinks").classList.remove("open"));
+if("IntersectionObserver" in window){document.documentElement.classList.add("io");
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.1});
-$$(".reveal,.section h2,.footer").forEach(e=>{e.classList.add("reveal");io.observe(e)});
+$$(".reveal,.section h2,.footer").forEach(e=>{e.classList.add("reveal");io.observe(e)});}
 const logo=new Image();logo.onload=()=>$$(".brand-symbol").forEach(e=>e.innerHTML='<img src="assets/logo.png" alt="Logo">');logo.src="assets/logo.png";
 
 $("#showBest").onclick=()=>{pick=null;viewChange(products)};

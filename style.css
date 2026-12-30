@@ -459,3 +459,20 @@ html.no-animations{scroll-behavior:auto}
  .nav-links.open{translate:0 0;visibility:visible}
 }
 @media(prefers-reduced-motion:reduce){#loader{display:none}.skeleton{animation:none}}
+html:not(.io) .reveal{opacity:1!important;translate:none!important;transform:none!important}
+.button,.nav-button,.enquire,.text-action,.footer-nav a,.contact-card a,.admin-trigger{display:inline-flex;align-items:center;min-height:44px}
+.rail-arrow,.menu-toggle{min-width:44px;min-height:44px}
+.product-card{display:flex;flex-direction:column}.product-info{flex:1;display:flex;flex-direction:column}.product-bottom{margin-top:auto}
+@media(min-width:1600px){.wrap{width:min(1320px,calc(100% - 96px))}}
+/* Bestsellers: equal cards, one crop, one warm grade */
+#productGrid{display:flex!important;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:20px}
+#productGrid .group{flex:0 0 100%;text-align:center}
+#productGrid .product-card,#productGrid .skeleton{flex:0 0 260px;min-width:0}
+#productGrid .skeleton{height:340px}
+#productGrid .product-photo{position:relative;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:1/1!important;padding:0!important;overflow:hidden;background:#eadfca;isolation:isolate}
+#productGrid .product-photo img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;margin:0;object-fit:cover!important;object-position:center;filter:sepia(.12) saturate(1.05) contrast(1.04) brightness(1.02)}
+#productGrid .product-photo::after{content:"";position:absolute;inset:0;background:#c59b56;opacity:.1;mix-blend-mode:multiply;pointer-events:none}
+#productGrid .badge{z-index:1}
+@media(max-width:600px){#productGrid{gap:12px}#productGrid .product-card,#productGrid .skeleton{flex-basis:calc(50% - 6px)}}
+@media(min-width:601px){#productGrid .product-card,#productGrid .skeleton{flex-basis:212px}}
+#productGrid .product-info small{display:block;color:var(--gold);font-weight:700}
