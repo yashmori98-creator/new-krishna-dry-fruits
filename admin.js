@@ -7,10 +7,10 @@ const sb=cfg.url&&!cfg.url.includes("YOUR-PROJECT")?window.supabase.createClient
 const STORAGE_KEYS={products:"nk_demo_products",categories:"nk_demo_categories",gallery:"nk_demo_gallery",testimonials:"nk_demo_testimonials",settings:"nk_demo_settings"};
 const DEMO_SEED={
  products:[
-  {id:"d1",name:"California Almonds",category_id:"Nuts",subcategory:"Premium",description:"Crunchy wholesome almonds.",image_url:"",starting_price:850,bestseller:true,enabled:true,sort_order:1},
-  {id:"d2",name:"W320 Cashews",category_id:"Nuts",subcategory:"W320",description:"Creamy cashew nuts.",image_url:"",starting_price:700,bestseller:true,enabled:true,sort_order:2},
-  {id:"d3",name:"Medjool Dates",category_id:"Dates & Khajoor",subcategory:"Premium",description:"Soft juicy dates.",image_url:"",starting_price:450,bestseller:true,enabled:true,sort_order:3},
-  {id:"d4",name:"Roasted Makhana",category_id:"Makhana",subcategory:"Plain",description:"Crunchy fox nuts.",image_url:"",starting_price:120,bestseller:true,enabled:true,sort_order:4}
+  {id:"d1",name:"California Almonds",category_id:"Nuts",subcategory:"Premium",description:"Crunchy wholesome almonds.",image_url:"",starting_price:850,bestSeller:true,enabled:true,sort_order:1},
+  {id:"d2",name:"W320 Cashews",category_id:"Nuts",subcategory:"W320",description:"Creamy cashew nuts.",image_url:"",starting_price:700,bestSeller:true,enabled:true,sort_order:2},
+  {id:"d3",name:"Medjool Dates",category_id:"Dates & Khajoor",subcategory:"Premium",description:"Soft juicy dates.",image_url:"",starting_price:450,bestSeller:true,enabled:true,sort_order:3},
+  {id:"d4",name:"Roasted Makhana",category_id:"Makhana",subcategory:"Plain",description:"Crunchy fox nuts.",image_url:"",starting_price:120,bestSeller:true,enabled:true,sort_order:4}
  ],
  categories:[
   {id:"c1",name:"Nuts",image_url:"",starting_price:null,sort_order:1,enabled:true},
@@ -24,13 +24,13 @@ const DEMO_SEED={
   {id:"g2",title:"Fresh Nuts",image_url:"",sort_order:2,enabled:true}
  ],
  testimonials:[
-  {id:"t1",name":"Rahul Sharma",review:"Best quality dry fruits in Ahmedabad!",rating:5,sort_order:1,enabled:true}
+  {id:"t1",name:"Rahul Sharma",review:"Best quality dry fruits in Ahmedabad!",rating:5,sort_order:1,enabled:true}
  ],
  settings:{id:1,store_name:"New Krishna Dry Fruits and More",phone:"+91 76986 67669",whatsapp:"+91 76986 67669",address:"Nr. Star Bazar, C-04, Home Town-5, New Ranip, Ahmedabad",opening_hours:"10:00 AM – 8:00 PM",email:"",instagram:"",facebook:"",logo_url:"",animations:true}
 };
 
-const F={products:"name,category_id,subcategory,description,image_url,starting_price,bestseller,enabled",categories:"name,image_url,starting_price,sort_order,enabled",gallery:"title,image_url,sort_order,enabled",testimonials:"name,review,rating,sort_order,enabled",site_settings:"phone,whatsapp,address,opening_hours,email,instagram,facebook,logo_url,animations"};
-const bools=["enabled","bestseller","animations"],nums=["sort_order","rating","starting_price"];
+const F={products:"name,category_id,subcategory,description,image_url,starting_price,bestSeller,enabled",categories:"name,image_url,starting_price,sort_order,enabled",gallery:"title,image_url,sort_order,enabled",testimonials:"name,review,rating,sort_order,enabled",site_settings:"phone,whatsapp,address,opening_hours,email,instagram,facebook,logo_url,animations"};
+const bools=["enabled","bestSeller","animations"],nums=["sort_order","rating","starting_price"];
 let tab="overview",data={};
 
 $("#connection").textContent=sb?"Supabase configured":(isDemoMode?"Demo mode — localStorage":"Add keys in supabase-config.js");
@@ -47,7 +47,7 @@ function show(t){
  $("#tabs").innerHTML=["overview",...Object.keys(F)].map(k=>`<button class="side-link ${k===t?"active":""}" data-t="${k}">${k.replace("site_","")}</button>`).join("");
  document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>show(b.dataset.t));
  const c=$("#content"),p=data.products;
- if(t==="overview"){c.innerHTML=`<div class="stats">${[["Active products",p.filter(x=>x.enabled).length],["Categories",data.categories.length],["Bestsellers",p.filter(x=>x.bestseller).length],["Hidden",p.filter(x=>!x.enabled).length]].map(([a,b])=>`<article class="panel"><small>${a}</small><strong>${b}</strong></article>`).join("")}</div>`;return}
+ if(t==="overview"){c.innerHTML=`<div class="stats">${[["Active products",p.filter(x=>x.enabled).length],["Categories",data.categories.length],["Bestsellers",p.filter(x=>x.bestSeller).length],["Hidden",p.filter(x=>!x.enabled).length]].map(([a,b])=>`<article class="panel"><small>${a}</small><strong>${b}</strong></article>`).join("")}</div>`;return}
  const one=t==="site_settings";
  c.innerHTML=`<button class="primary" id="add">${one?"Edit settings":"Add new"}</button><div class="list">${one?"":data[t].map((r,i)=>`<article class="item">${r.image_url?`<img src="${esc(r.image_url)}" alt="">`:""}<div><b>${esc(r.name||r.title)}</b><small>${r.enabled?"Visible":"Hidden"}</small></div><button data-e="${i}">Edit</button><button class="danger" data-d="${i}">Delete</button></article>`).join("")}</div>`;
  $("#add").onclick=()=>edit(one?data[t][0]:null);
