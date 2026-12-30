@@ -1,0 +1,150 @@
+Save every image directly in this assets folder with exactly these names.
+
+WEBSITE
+logo.png
+hero.jpg
+special.jpg
+about.jpg
+gallery-1.jpg
+gallery-2.jpg
+gallery-3.jpg
+gallery-4.jpg
+gallery-5.jpg
+gallery-6.jpg
+
+NUTS
+cat-nuts.jpg  (category circle)
+almonds.jpg  = Almonds
+california-almonds.jpg  = California Almonds
+mamra-almonds.jpg  = Mamra Almonds
+cashews.jpg  = Cashews
+w240-cashews.jpg  = W240 Cashews
+w320-cashews.jpg  = W320 Cashews
+walnuts.jpg  = Walnuts
+walnut-kernels.jpg  = Walnut Kernels
+pistachios.jpg  = Pistachios
+roasted-pistachios.jpg  = Roasted Pistachios
+hazelnuts.jpg  = Hazelnuts
+macadamia-nuts.jpg  = Macadamia Nuts
+brazil-nuts.jpg  = Brazil Nuts
+pecans.jpg  = Pecans
+
+SEEDS
+cat-seeds.jpg  (category circle)
+pumpkin-seeds.jpg  = Pumpkin Seeds
+sunflower-seeds.jpg  = Sunflower Seeds
+chia-seeds.jpg  = Chia Seeds
+flax-seeds.jpg  = Flax Seeds
+watermelon-seeds.jpg  = Watermelon Seeds
+muskmelon-seeds.jpg  = Muskmelon Seeds
+sesame-seeds.jpg  = Sesame Seeds
+black-sesame-seeds.jpg  = Black Sesame Seeds
+basil-seeds-sabja.jpg  = Basil Seeds (Sabja)
+hemp-seeds.jpg  = Hemp Seeds
+
+DRIED FRUITS
+cat-dried-fruits.jpg  (category circle)
+anjeer.jpg  = Anjeer
+dried-apricots.jpg  = Dried Apricots
+dried-cranberries.jpg  = Dried Cranberries
+dried-blueberries.jpg  = Dried Blueberries
+dried-mango.jpg  = Dried Mango
+dried-kiwi.jpg  = Dried Kiwi
+dried-pineapple.jpg  = Dried Pineapple
+dried-papaya.jpg  = Dried Papaya
+prunes.jpg  = Prunes
+dry-dates.jpg  = Dry Dates
+
+RAISINS & KISHMISH
+cat-raisins-kishmish.jpg  (category circle)
+green-raisins.jpg  = Green Raisins
+golden-raisins.jpg  = Golden Raisins
+black-raisins.jpg  = Black Raisins
+brown-raisins.jpg  = Brown Raisins
+long-raisins.jpg  = Long Raisins
+seedless-raisins.jpg  = Seedless Raisins
+munakka.jpg  = Munakka
+
+DATES & KHAJOOR
+cat-dates-khajoor.jpg  (category circle)
+medjool-dates.jpg  = Medjool Dates
+ajwa-dates.jpg  = Ajwa Dates
+kimia-dates.jpg  = Kimia Dates
+safawi-dates.jpg  = Safawi Dates
+mabroom-dates.jpg  = Mabroom Dates
+sukkari-dates.jpg  = Sukkari Dates
+kalmi-dates.jpg  = Kalmi Dates
+zahidi-dates.jpg  = Zahidi Dates
+
+ROASTED & SALTED
+cat-roasted-salted.jpg  (category circle)
+roasted-almonds.jpg  = Roasted Almonds
+salted-almonds.jpg  = Salted Almonds
+roasted-cashews.jpg  = Roasted Cashews
+masala-cashews.jpg  = Masala Cashews
+salted-pistachios.jpg  = Salted Pistachios
+roasted-pistachios.jpg  = Roasted Pistachios
+roasted-peanuts.jpg  = Roasted Peanuts
+peri-peri-nuts.jpg  = Peri Peri Nuts
+honey-roasted-nuts.jpg  = Honey Roasted Nuts
+mixed-roasted-nuts.jpg  = Mixed Roasted Nuts
+
+MAKHANA
+cat-makhana.jpg  (category circle)
+plain-makhana.jpg  = Plain Makhana
+roasted-makhana.jpg  = Roasted Makhana
+salted-makhana.jpg  = Salted Makhana
+peri-peri-makhana.jpg  = Peri Peri Makhana
+cheese-makhana.jpg  = Cheese Makhana
+pudina-makhana.jpg  = Pudina Makhana
+caramel-makhana.jpg  = Caramel Makhana
+
+DRY FRUIT MIXES
+cat-dry-fruit-mixes.jpg  (category circle)
+premium-dry-fruit-mix.jpg  = Premium Dry Fruit Mix
+daily-healthy-mix.jpg  = Daily Healthy Mix
+trail-mix.jpg  = Trail Mix
+nuts-seeds-mix.jpg  = Nuts & Seeds Mix
+royal-dry-fruit-mix.jpg  = Royal Dry Fruit Mix
+student-energy-mix.jpg  = Student Energy Mix
+office-snack-mix.jpg  = Office Snack Mix
+family-pack-mix.jpg  = Family Pack Mix
+
+PEANUTS & LEGUMES
+cat-peanuts-legumes.jpg  (category circle)
+raw-peanuts.jpg  = Raw Peanuts
+roasted-peanuts.jpg  = Roasted Peanuts
+salted-peanuts.jpg  = Salted Peanuts
+masala-peanuts.jpg  = Masala Peanuts
+peanut-kernels.jpg  = Peanut Kernels
+roasted-chana.jpg  = Roasted Chana
+chana-dal.jpg  = Chana Dal
+
+COCONUT PRODUCTS
+cat-coconut-products.jpg  (category circle)
+dry-coconut.jpg  = Dry Coconut
+coconut-slices.jpg  = Coconut Slices
+desiccated-coconut.jpg  = Desiccated Coconut
+coconut-chips.jpg  = Coconut Chips
+dry-coconut-powder.jpg  = Dry Coconut Powder
+
+DRY FRUIT SWEETS
+cat-dry-fruit-sweets.jpg  (category circle)
+anjeer-roll.jpg  = Anjeer Roll
+khajoor-roll.jpg  = Khajoor Roll
+dry-fruit-laddu.jpg  = Dry Fruit Laddu
+dry-fruit-chikki.jpg  = Dry Fruit Chikki
+kaju-katli.jpg  = Kaju Katli
+dry-fruit-barfi.jpg  = Dry Fruit Barfi
+dry-fruit-bites.jpg  = Dry Fruit Bites
+
+POWDERS & FLAKES
+cat-powders-flakes.jpg  (category circle)
+almond-powder.jpg  = Almond Powder
+cashew-powder.jpg  = Cashew Powder
+pistachio-powder.jpg  = Pistachio Powder
+walnut-powder.jpg  = Walnut Powder
+dry-coconut-powder.jpg  = Dry Coconut Powder
+almond-flakes.jpg  = Almond Flakes
+pistachio-flakes.jpg  = Pistachio Flakes
+mixed-dry-fruit-powder.jpg  = Mixed Dry Fruit Powder

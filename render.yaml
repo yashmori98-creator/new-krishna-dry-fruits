@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: new-krishna-dry-fruits
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
